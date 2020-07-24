@@ -4,3 +4,22 @@
 
 ## How to use:
 1. ```cd server/server/mp3```
+2. Edit txtTospeech.js
+
+```js
+/**
+ * Array to translate:
+ * fileName: name of the mp3 file (that will be save under ./mp3 folder)
+ * txt: text to translate to speech
+ */
+const txtToTranslate = [
+    {
+        fileName: 'a',
+        txt: 'a'
+    },
+    {
+        fileName: 'b',
+        txt: 'b'
+    }
+]
+```
