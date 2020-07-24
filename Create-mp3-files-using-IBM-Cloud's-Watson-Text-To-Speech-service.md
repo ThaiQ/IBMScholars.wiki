@@ -35,3 +35,7 @@ const txtToTranslate = [
 
 4. ```cd``` back to ```IBMScholars``` folder directory
 5. ```npm run server```
+
+## Error:
+Some time you will get this
+![image](https://user-images.githubusercontent.com/18486562/88424914-4806f400-cda3-11ea-9928-2e50fc48c716.png)
