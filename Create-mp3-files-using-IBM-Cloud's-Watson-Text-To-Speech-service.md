@@ -1,8 +1,10 @@
-## Understand:
+# Understand:
 1. Remember ```npm run install-server``` before get started.
 2. MP3 files will be create in ```server/server/mp3/mp3/``` by ```server/server/mp3/txtTOspeech.js```
+3. You need to run server along with frontend to server the mp3
 
-## How to use:
+# How to use:
+## Backend
 1. ```cd server/server/mp3```
 2. Edit txtTospeech.js
 
@@ -39,3 +41,8 @@ const txtToTranslate = [
 ## Error:
 Some time you will get this
 ![image](https://user-images.githubusercontent.com/18486562/88424914-4806f400-cda3-11ea-9928-2e50fc48c716.png)
+Keep running ```node txtTOspeech.js``` untill all of your files are created
+![image](https://user-images.githubusercontent.com/18486562/88424999-78e72900-cda3-11ea-865f-96f082f9b2be.png)
+
+## Frontend:
+1. Must have ```js const {base_URL} = require('../../const')```
