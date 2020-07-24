@@ -41,7 +41,7 @@ const txtToTranslate = [
 ## Error:
 Some time you will get this
 ![image](https://user-images.githubusercontent.com/18486562/88424914-4806f400-cda3-11ea-9928-2e50fc48c716.png)
-Keep running ```node txtTOspeech.js``` untill all of your files are created
+Keep running ```node txtTOspeech.js``` until all of your files are created
 ![image](https://user-images.githubusercontent.com/18486562/88424999-78e72900-cda3-11ea-865f-96f082f9b2be.png)
 
 ## Frontend:
