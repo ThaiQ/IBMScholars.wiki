@@ -7,10 +7,12 @@
 2. Edit txtTospeech.js
 
 ```js
-/**
+/**    EDIT THIS ARRAY BY ADDING ANOTHER ELEMENT that you want to translate into speech
  * Array to translate:
  * fileName: name of the mp3 file (that will be save under ./mp3 folder)
  * txt: text to translate to speech
+ * 
+ * Run "node txtTOspeech.js" in this mp3 folder (remember to cd into it)
  */
 const txtToTranslate = [
     {
@@ -20,6 +22,16 @@ const txtToTranslate = [
     {
         fileName: 'b',
         txt: 'b'
-    }
+    },
+    {
+        fileName: 'testfileName',
+        txt: 'this is a test STRING that will get translate into mp3 in the mp3 folder'
+    },
+     ...
 ]
 ```
+
+3. Run ```node txtTOspeech.js``` in the ```server/server/mp3``` folder you are already in.
+
+4. ```cd``` back to ```IBMScholars``` folder directory
+5. ```npm run server```
