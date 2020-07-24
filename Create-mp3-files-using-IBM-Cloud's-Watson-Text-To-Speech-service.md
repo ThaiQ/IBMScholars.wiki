@@ -3,6 +3,7 @@
 2. MP3 files will be create in ```server/server/mp3/mp3/``` by ```server/server/mp3/txtTOspeech.js```
 3. You need to run server along with frontend to serve the mp3
 4. **All of your mp3 files are/and should be saved in ```server/server/mp3/mp3/```**
+5. **In a nutshell, add any mp3 file into server/server/mp3/mp3. Run server. Then you can access them at localhost:3001/mp3/fileName**
 
 # How to use:
 ## Backend
