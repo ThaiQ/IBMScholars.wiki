@@ -48,4 +48,28 @@ Keep running ```node txtTOspeech.js``` untill all of your files are created
 1. Must have 
 ```js 
 const {base_URL} = require('../../const')
-``` import
+```
+
+2. Sample frontend-code
+```js
+import React, {useState, useEffect} from 'react';
+const {base_URL} = require('../../const')
+
+export default function Sample(props) {
+  return (
+    <div>
+      <audio controls>
+        <source src={base_URL+'/mp3/a'} type="audio/mp3"/>
+        Your browser does not support the audio tag.
+      </audio>
+      <audio controls>
+        <source src={base_URL+'/mp3/b'} type="audio/mp3"/>
+        Your browser does not support the audio tag.
+      </audio>
+    </div>
+  );
+}
+```
+
+***Notice*** : ```src={base_URL+'/mp3/a'}``` where ```"a"``` is the mp3 file name
+If you have a ```testSounds.mp3``` then ```src={base_URL+'/mp3/testSounds'}```
