@@ -7,7 +7,7 @@
 # How to use:
 ## Backend
 1. ```cd server/server/mp3```
-2. Edit txtTospeech.js
+2. Edit **txtTospeech.js**
 
 ```js
 /**    EDIT THIS ARRAY BY ADDING ANOTHER ELEMENT that you want to translate into speech
