@@ -1,5 +1,5 @@
 ## Notifications:
-Checkout Frontend at: [https://ibm-goodtechscholars.mybluemix.net/](https://ibm-goodtechscholars.mybluemix.net/)
+Checkout Frontend at: [https://ibm-goodtechscholars.mybluemix.net/](https://ibm-goodtechscholars.mybluemix.net/)  
 Checkout Backend's status at: [https://ibm-scholars-server.us-south.cf.appdomain.cloud](https://ibm-scholars-server.us-south.cf.appdomain.cloud)
 
 # Changes:
